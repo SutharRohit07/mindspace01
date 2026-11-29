@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MindSpace 🌿
 
 A voluntary, anonymous, low-pressure student mental well-being community platform (PuneHacks).
@@ -46,3 +47,6 @@ A voluntary, anonymous, low-pressure student mental well-being community platfor
    - `NEXT_PUBLIC_APP_URL` (your `https://your-app.vercel.app` URL)
 4. In Supabase **Authentication → URL Configuration**, add your Vercel URL to **Site URL** and **Redirect URLs** (`https://your-app.vercel.app/auth/callback`).
 5. Deploy!
+=======
+# mindspace01
+>>>>>>> origin/main
